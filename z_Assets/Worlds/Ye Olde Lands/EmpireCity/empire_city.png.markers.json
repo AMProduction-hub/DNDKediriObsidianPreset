@@ -1,0 +1,31 @@
+{
+  "size": {
+    "w": 4008,
+    "h": 2955
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [],
+  "bases": [
+    "z_Assets/Worlds/Ye Olde Lands/EmpireCity/empire_city.png"
+  ],
+  "overlays": [],
+  "activeBase": "z_Assets/Worlds/Ye Olde Lands/EmpireCity/empire_city.png",
+  "measurement": {
+    "scales": {},
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false
+  },
+  "pinSizeOverrides": {},
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "textLayers": []
+}

@@ -1,0 +1,358 @@
+{
+  "main": {
+    "id": "35dc58889efc7af6",
+    "type": "split",
+    "children": [
+      {
+        "id": "f6284abed94dd4be",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6293d84b70c86b76",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1. The_Party/Adventurer Guild™ Intern/Ranu Kumbolo.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Ranu Kumbolo"
+            }
+          },
+          {
+            "id": "dcdf8c4937125dcd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2. Session_Journals/Ye Cometh Aren't Ye/04.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "04"
+            }
+          },
+          {
+            "id": "bb8e5e30c1cfc7a6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1. The_Party/Adventurer Guild™ Intern/Moira.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Moira"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ef2fa061dc384dbb",
+    "type": "split",
+    "children": [
+      {
+        "id": "776915f0f047e046",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2911de48d50d504c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f7191f1a02d83b6c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "Jess",
+                "matchingCase": true,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "6da38734e1b60552",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "d8b4a9eb10d29cc6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "0. DM_Screen/DM_SideScreen_2024.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "DM_SideScreen_2024"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 370.5
+  },
+  "right": {
+    "id": "4376769ea3073bd6",
+    "type": "split",
+    "children": [
+      {
+        "id": "09384058bb1c4e72",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "01866bcbc2fd8a19",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "505cdf32bf6b016b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "0-Scratch Notes/Untitled 1.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Untitled 1"
+            }
+          },
+          {
+            "id": "e0476cfc571d360e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "734965fc2bb6a962",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2-World/Places/Shop of Stuff.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Shop of Stuff"
+            }
+          },
+          {
+            "id": "c8c0bd3a84d4d5f1",
+            "type": "leaf",
+            "state": {
+              "type": "MAIN_VIEW",
+              "state": {},
+              "icon": "srt-ribbon",
+              "title": "Solo RPG Toolkit"
+            }
+          },
+          {
+            "id": "3939dbe56020682d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c03ef356c5b60746",
+            "type": "leaf",
+            "state": {
+              "type": "initiative-tracker-view",
+              "state": {},
+              "icon": "initiative-tracker",
+              "title": "Initiative Tracker"
+            }
+          },
+          {
+            "id": "a489a48c0bdb94f3",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
+              "icon": "dices",
+              "title": "Dice Tray"
+            }
+          },
+          {
+            "id": "45c2adb070147469",
+            "type": "leaf",
+            "state": {
+              "type": "ttrpg-soundboard-view",
+              "state": {
+                "activeSlot": "A"
+              },
+              "icon": "music",
+              "title": "Soundboard"
+            }
+          }
+        ],
+        "currentTab": 8
+      },
+      {
+        "id": "6be194ff7c8e6b33",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "439a8c537d5a8d6d",
+            "type": "leaf",
+            "state": {
+              "type": "ttrpg-soundboard-nowplaying",
+              "state": {},
+              "icon": "music-2",
+              "title": "Now playing"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 440.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "command-palette:Open command palette": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "obsidian-custom-frames:Open Obsidian Forum": false,
+      "obsidian-5e-statblocks:Open Creature pane": false,
+      "initiative-tracker:Initiative Tracker Encounter Builder": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-import-json:JSON/CSV Importer": false,
+      "obsidian42-brat:BRAT": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-kanban:Create new board": false,
+      "helpmate:HelpMate": false,
+      "solo-rpg-toolkit:Solo RPG Toolkit": false,
+      "obsidian-leaflet-plugin:Open Leaflet Map": false,
+      "pexels-banner:🚩 Pixel Banner Menu": false,
+      "templater-obsidian:Templater": false,
+      "ttrpg-soundboard:Open soundboard": false
+    }
+  },
+  "active": "bb8e5e30c1cfc7a6",
+  "lastOpenFiles": [
+    "z_Assets/Characters/sebats.jpeg",
+    "1. The_Party/Adventurer Guild™ Intern/Rudi Budiman.md",
+    "1. The_Party/Adventurer Guild™ Intern/Iarus Valzes.md",
+    "1. The_Party/Adventurer Guild™ Intern/Ranu Kumbolo.md",
+    "1. The_Party/Adventurer Guild™ Intern/Moira.md",
+    "1. The_Party/Adventurer Guild™ Intern/0. Hero's Journey.excalidraw.md",
+    "2. Session_Journals/Ye Cometh Aren't Ye/06.md",
+    "2. Session_Journals/Ye Cometh Aren't Ye/01.md",
+    "2. Session_Journals/Ye Cometh Aren't Ye/02.md",
+    "2. Session_Journals/Ye Cometh Aren't Ye/07.md",
+    "z_Assets/Characters/Party_AdventurerIntern/Comic4.png",
+    "z_Assets/Characters/Party_AdventurerIntern/pletot.png",
+    "z_Assets/Characters/Party_AdventurerIntern/kissy.png",
+    "z_Assets/Characters/Party_AdventurerIntern/kadalhuh.png",
+    "1. The_Party/Adventurer Guild™ Intern/Darius Valen.md",
+    "2. Session_Journals/Ye Cometh Aren't Ye/04.md",
+    "2. Session_Journals/Ye Cometh Aren't Ye/05.md",
+    "2. Session_Journals/Ye Cometh Aren't Ye/03.md",
+    "z_Assets/Characters/Party_AdventurerIntern/chocodeath.png",
+    "2. Session_Journals/Ye Cometh Aren't Ye",
+    "1. The_Party/EnterPartyName/Froggo/Froggo.md",
+    "z_Assets/Characters/Party_AdventurerIntern/nat1_3x.png",
+    "1. World/Ye Olde Lands/Ye Olde Lands.md",
+    "1. World/Feywild of Jayabaya/Feywild of Jayabaya.md",
+    "1. World/Feywild of Jayabaya/0. Adventures/One-Shots/EnterPartyName and The Magical Sourdough™.md",
+    "1. The_Party/EnterPartyName/Ujang Kedu/Ujang Kedu.md",
+    "z_Assets/Characters/Party_AdventurerIntern/faceclaim/rudibudiman.png",
+    "z_Assets/Characters/Party_AdventurerIntern/faceclaim/ranukumbolo.png",
+    "z_Assets/Characters/Party_AdventurerIntern/faceclaim/moira.png",
+    "z_Assets/Characters/Party_AdventurerIntern/faceclaim/darius.png",
+    "1. World/Ye Olde Lands/0. Adventures/Ye Cometh Arent Ye",
+    "1. World/Ye Olde Lands/0. Adventures",
+    "1. The_Party/EnterPartyName/EnterPartyName.base",
+    "z_Assets/Characters/Party_AdventurerIntern/faceclaim/Unconfirmed 700299.crdownload",
+    "0. DM_Screen/DM_SideScreen_2024.md",
+    "0. DM_Screen/0. DM_Screen.md",
+    "z_Assets/Characters/Party_AdventurerIntern/faceclaim/Unconfirmed 766407.crdownload",
+    "2. Mechanics/classes/bard-xphb.md",
+    "z_Assets/Characters/Party_AdventurerIntern/faceclaim/Unconfirmed 684226.crdownload",
+    "z_Assets/Characters/Party_AdventurerIntern/faceclaim",
+    "z_Assets/Characters/Party_AdventurerIntern/New folder",
+    "2. Mechanics/classes/ranger-xphb.md",
+    "z_Assets/Characters/Party_AdventurerIntern",
+    "1. The_Party/EnterPartyName/Gwyn Larthanis/Gwyn Larthanis.md",
+    "0. DM_Screen/Currency_Calculator.md",
+    "0. DM_Screen/0. LazyGM_Workbook/04 - Example Strong Starts.md",
+    "1. World/1. World.canvas",
+    "0-Scratch Notes/Untitled.canvas",
+    "0-Scratch Notes/MoC - Canvas Home Page.canvas",
+    "Untitled.canvas"
+  ]
+}

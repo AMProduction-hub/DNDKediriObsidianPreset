@@ -1,0 +1,35 @@
+---
+obsidianUIMode: preview
+cssclasses:
+- json5e-spell
+tags:
+- ttrpg-cli/compendium/src/5e/xphb
+- ttrpg-cli/spell/class/bard
+- ttrpg-cli/spell/class/sorcerer
+- ttrpg-cli/spell/class/wizard
+- ttrpg-cli/spell/feat/magic-initiate/wizard-spells
+- ttrpg-cli/spell/level/1st-level
+- ttrpg-cli/spell/school/abjuration
+- ttrpg-cli/spell/subclass/college-of-lore
+classes:
+- Bard
+- Bard (College of Lore)
+- Sorcerer
+- Wizard
+aliases:
+- "Shield"
+---
+# Shield
+*1st-level, Abjuration*  
+
+
+- **Casting time:** 1 Reaction
+- **Range:** Self
+- **Components:** V, S
+- **Duration:** 1 round
+
+An imperceptible barrier of magical force protects you. Until the start of your next turn, you have a +5 bonus to AC, including against the triggering attack, and you take no damage from [Magic Missile](2.%20Mechanics/spells/magic-missile-xphb.md).
+
+**Classes**: [Bard (College of Lore)](2.%20Mechanics/lists/list-spells-classes-college-of-lore-xphb.md "subclass=XPHB;class=XPHB"); [Bard](2.%20Mechanics/lists/list-spells-classes-bard.md); [Sorcerer](2.%20Mechanics/lists/list-spells-classes-sorcerer.md); [Wizard](2.%20Mechanics/lists/list-spells-classes-wizard.md)
+
+*Source: Player's Handbook (2024) p. 316. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)*

@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"150a6d0cbd3e2697","type":"file","file":"1. World/Ye Olde Lands/Ye Olde Lands.md","x":-960,"y":-380,"width":920,"height":580},
+		{"id":"41ad60e8fb86cf21","type":"file","file":"1. World/Feywild of Jayabaya/Feywild of Jayabaya.md","x":260,"y":-300,"width":900,"height":560},
+		{"id":"41b719c2e908945e","type":"file","file":"1. World/Jungle of Jyggalag/Jungle of Jyggalag.md","x":-960,"y":-1280,"width":620,"height":400},
+		{"id":"0b33629669cf801d","type":"text","text":"# **THE WACKYVERSE**\n\nIn a universe so far far away there is a dimension where it hold silliness and unseriousness in it. \n\n**The Neo*** the master of all the universe and the creator of all of the universe, when creating this universe accidentally drop to many *silliness*, *unseriousness*, *lollygaging* mixture hence the universe became such chaos as this.\n\nSo forth the name of  this universe... is called ***The Wackyverse***.\n\n","x":-140,"y":-840,"width":680,"height":300},
+		{"id":"8a6331943eb51ab4","type":"file","file":"1. World/The Chronicles of Wizard suaraBatuk™/The Chronicles of Wizard suaraBatuk™.md","x":880,"y":-1120,"width":560,"height":400}
+	],
+	"edges":[
+		{"id":"86aa63b79bf29fec","fromNode":"150a6d0cbd3e2697","fromSide":"top","toNode":"0b33629669cf801d","toSide":"left"},
+		{"id":"b2a58f46e0210038","fromNode":"41ad60e8fb86cf21","fromSide":"top","toNode":"0b33629669cf801d","toSide":"bottom"},
+		{"id":"7f6559827c8647d4","fromNode":"8a6331943eb51ab4","fromSide":"left","toNode":"0b33629669cf801d","toSide":"right"},
+		{"id":"7470b441736aeda3","fromNode":"41b719c2e908945e","fromSide":"right","toNode":"0b33629669cf801d","toSide":"top"}
+	]
+}

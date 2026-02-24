@@ -1,0 +1,190 @@
+---
+obsidianUIMode: preview
+cssclasses:
+- json5e-note
+tags:
+- ttrpg-cli/spell/list/subclass/college-of-lore
+aliases:
+- "Spells for College of Lore"
+---
+# Spells for College of Lore
+
+## Cantrip
+
+- [Acid Splash](2.%20Mechanics/spells/acid-splash-xphb.md "XPHB") at class level 6
+- [Chill Touch](2.%20Mechanics/spells/chill-touch-xphb.md "XPHB") at class level 6
+- [Dancing Lights](2.%20Mechanics/spells/dancing-lights-xphb.md "XPHB") at class level 6
+- [Druidcraft](2.%20Mechanics/spells/druidcraft-xphb.md "XPHB") at class level 6
+- [Elementalism](2.%20Mechanics/spells/elementalism-xphb.md "XPHB") at class level 6
+- [Fire Bolt](2.%20Mechanics/spells/fire-bolt-xphb.md "XPHB") at class level 6
+- [Guidance](2.%20Mechanics/spells/guidance-xphb.md "XPHB") at class level 6
+- [Light](2.%20Mechanics/spells/light-xphb.md "XPHB") at class level 6
+- [Mage Hand](2.%20Mechanics/spells/mage-hand-xphb.md "XPHB") at class level 6
+- [Mending](2.%20Mechanics/spells/mending-xphb.md "XPHB") at class level 6
+- [Message](2.%20Mechanics/spells/message-xphb.md "XPHB") at class level 6
+- [Minor Illusion](2.%20Mechanics/spells/minor-illusion-xphb.md "XPHB") at class level 6
+- [Poison Spray](2.%20Mechanics/spells/poison-spray-xphb.md "XPHB") at class level 6
+- [Prestidigitation](2.%20Mechanics/spells/prestidigitation-xphb.md "XPHB") at class level 6
+- [Produce Flame](2.%20Mechanics/spells/produce-flame-xphb.md "XPHB") at class level 6
+- [Ray of Frost](2.%20Mechanics/spells/ray-of-frost-xphb.md "XPHB") at class level 6
+- [Resistance](2.%20Mechanics/spells/resistance-xphb.md "XPHB") at class level 6
+- [Sacred Flame](2.%20Mechanics/spells/sacred-flame-xphb.md "XPHB") at class level 6
+- [Shillelagh](2.%20Mechanics/spells/shillelagh-xphb.md "XPHB") at class level 6
+- [Shocking Grasp](2.%20Mechanics/spells/shocking-grasp-xphb.md "XPHB") at class level 6
+- [Spare the Dying](2.%20Mechanics/spells/spare-the-dying-xphb.md "XPHB") at class level 6
+- [Starry Wisp](2.%20Mechanics/spells/starry-wisp-xphb.md "XPHB") at class level 6
+- [Thaumaturgy](2.%20Mechanics/spells/thaumaturgy-xphb.md "XPHB") at class level 6
+- [True Strike](2.%20Mechanics/spells/true-strike-xphb.md "XPHB") at class level 6
+
+## 1st Level
+
+- [Alarm](2.%20Mechanics/spells/alarm-xphb.md "XPHB") at class level 6
+- [Animal Friendship](2.%20Mechanics/spells/animal-friendship-xphb.md "XPHB") at class level 6
+- [Bane](2.%20Mechanics/spells/bane-xphb.md "XPHB") at class level 6
+- [Bless](2.%20Mechanics/spells/bless-xphb.md "XPHB") at class level 6
+- [Burning Hands](2.%20Mechanics/spells/burning-hands-xphb.md "XPHB") at class level 6
+- [Charm Person](2.%20Mechanics/spells/charm-person-xphb.md "XPHB") at class level 6
+- [Chromatic Orb](2.%20Mechanics/spells/chromatic-orb-xphb.md "XPHB") at class level 6
+- [Color Spray](2.%20Mechanics/spells/color-spray-xphb.md "XPHB") at class level 6
+- [Command](2.%20Mechanics/spells/command-xphb.md "XPHB") at class level 6
+- [Comprehend Languages](2.%20Mechanics/spells/comprehend-languages-xphb.md "XPHB") at class level 6
+- [Create or Destroy Water](2.%20Mechanics/spells/create-or-destroy-water-xphb.md "XPHB") at class level 6
+- [Cure Wounds](2.%20Mechanics/spells/cure-wounds-xphb.md "XPHB") at class level 6
+- [Detect Evil and Good](2.%20Mechanics/spells/detect-evil-and-good-xphb.md "XPHB") at class level 6
+- [Detect Magic](2.%20Mechanics/spells/detect-magic-xphb.md "XPHB") at class level 6
+- [Detect Poison and Disease](2.%20Mechanics/spells/detect-poison-and-disease-xphb.md "XPHB") at class level 6
+- [Disguise Self](2.%20Mechanics/spells/disguise-self-xphb.md "XPHB") at class level 6
+- [Entangle](2.%20Mechanics/spells/entangle-xphb.md "XPHB") at class level 6
+- [Expeditious Retreat](2.%20Mechanics/spells/expeditious-retreat-xphb.md "XPHB") at class level 6
+- [Faerie Fire](2.%20Mechanics/spells/faerie-fire-xphb.md "XPHB") at class level 6
+- [False Life](2.%20Mechanics/spells/false-life-xphb.md "XPHB") at class level 6
+- [Feather Fall](2.%20Mechanics/spells/feather-fall-xphb.md "XPHB") at class level 6
+- [Find Familiar](2.%20Mechanics/spells/find-familiar-xphb.md "XPHB") at class level 6
+- [Fog Cloud](2.%20Mechanics/spells/fog-cloud-xphb.md "XPHB") at class level 6
+- [Goodberry](2.%20Mechanics/spells/goodberry-xphb.md "XPHB") at class level 6
+- [Grease](2.%20Mechanics/spells/grease-xphb.md "XPHB") at class level 6
+- [Guiding Bolt](2.%20Mechanics/spells/guiding-bolt-xphb.md "XPHB") at class level 6
+- [Healing Word](2.%20Mechanics/spells/healing-word-xphb.md "XPHB") at class level 6
+- [Ice Knife](2.%20Mechanics/spells/ice-knife-xphb.md "XPHB") at class level 6
+- [Identify](2.%20Mechanics/spells/identify-xphb.md "XPHB") at class level 6
+- [Illusory Script](2.%20Mechanics/spells/illusory-script-xphb.md "XPHB") at class level 6
+- [Inflict Wounds](2.%20Mechanics/spells/inflict-wounds-xphb.md "XPHB") at class level 6
+- [Jump](2.%20Mechanics/spells/jump-xphb.md "XPHB") at class level 6
+- [Longstrider](2.%20Mechanics/spells/longstrider-xphb.md "XPHB") at class level 6
+- [Mage Armor](2.%20Mechanics/spells/mage-armor-xphb.md "XPHB") at class level 6
+- [Magic Missile](2.%20Mechanics/spells/magic-missile-xphb.md "XPHB") at class level 6
+- [Protection from Evil and Good](2.%20Mechanics/spells/protection-from-evil-and-good-xphb.md "XPHB") at class level 6
+- [Purify Food and Drink](2.%20Mechanics/spells/purify-food-and-drink-xphb.md "XPHB") at class level 6
+- [Ray of Sickness](2.%20Mechanics/spells/ray-of-sickness-xphb.md "XPHB") at class level 6
+- [Sanctuary](2.%20Mechanics/spells/sanctuary-xphb.md "XPHB") at class level 6
+- [Shield](2.%20Mechanics/spells/shield-xphb.md "XPHB") at class level 6
+- [Shield of Faith](2.%20Mechanics/spells/shield-of-faith-xphb.md "XPHB") at class level 6
+- [Silent Image](2.%20Mechanics/spells/silent-image-xphb.md "XPHB") at class level 6
+- [Sleep](2.%20Mechanics/spells/sleep-xphb.md "XPHB") at class level 6
+- [Speak with Animals](2.%20Mechanics/spells/speak-with-animals-xphb.md "XPHB") at class level 6
+- [Tasha's Hideous Laughter](2.%20Mechanics/spells/tashas-hideous-laughter-xphb.md "XPHB") at class level 6
+- [Tenser's Floating Disk](2.%20Mechanics/spells/tensers-floating-disk-xphb.md "XPHB") at class level 6
+- [Thunderwave](2.%20Mechanics/spells/thunderwave-xphb.md "XPHB") at class level 6
+- [Unseen Servant](2.%20Mechanics/spells/unseen-servant-xphb.md "XPHB") at class level 6
+
+## 2nd Level
+
+- [Aid](2.%20Mechanics/spells/aid-xphb.md "XPHB") at class level 6
+- [Alter Self](2.%20Mechanics/spells/alter-self-xphb.md "XPHB") at class level 6
+- [Animal Messenger](2.%20Mechanics/spells/animal-messenger-xphb.md "XPHB") at class level 6
+- [Arcane Lock](2.%20Mechanics/spells/arcane-lock-xphb.md "XPHB") at class level 6
+- [Augury](2.%20Mechanics/spells/augury-xphb.md "XPHB") at class level 6
+- [Barkskin](2.%20Mechanics/spells/barkskin-xphb.md "XPHB") at class level 6
+- [Blindness/Deafness](2.%20Mechanics/spells/blindness-deafness-xphb.md "XPHB") at class level 6
+- [Blur](2.%20Mechanics/spells/blur-xphb.md "XPHB") at class level 6
+- [Calm Emotions](2.%20Mechanics/spells/calm-emotions-xphb.md "XPHB") at class level 6
+- [Continual Flame](2.%20Mechanics/spells/continual-flame-xphb.md "XPHB") at class level 6
+- [Darkness](2.%20Mechanics/spells/darkness-xphb.md "XPHB") at class level 6
+- [Darkvision](2.%20Mechanics/spells/darkvision-xphb.md "XPHB") at class level 6
+- [Detect Thoughts](2.%20Mechanics/spells/detect-thoughts-xphb.md "XPHB") at class level 6
+- [Dragon's Breath](2.%20Mechanics/spells/dragons-breath-xphb.md "XPHB") at class level 6
+- [Enhance Ability](2.%20Mechanics/spells/enhance-ability-xphb.md "XPHB") at class level 6
+- [Enlarge/Reduce](2.%20Mechanics/spells/enlarge-reduce-xphb.md "XPHB") at class level 6
+- [Find Traps](2.%20Mechanics/spells/find-traps-xphb.md "XPHB") at class level 6
+- [Flame Blade](2.%20Mechanics/spells/flame-blade-xphb.md "XPHB") at class level 6
+- [Flaming Sphere](2.%20Mechanics/spells/flaming-sphere-xphb.md "XPHB") at class level 6
+- [Gentle Repose](2.%20Mechanics/spells/gentle-repose-xphb.md "XPHB") at class level 6
+- [Gust of Wind](2.%20Mechanics/spells/gust-of-wind-xphb.md "XPHB") at class level 6
+- [Heat Metal](2.%20Mechanics/spells/heat-metal-xphb.md "XPHB") at class level 6
+- [Hold Person](2.%20Mechanics/spells/hold-person-xphb.md "XPHB") at class level 6
+- [Invisibility](2.%20Mechanics/spells/invisibility-xphb.md "XPHB") at class level 6
+- [Knock](2.%20Mechanics/spells/knock-xphb.md "XPHB") at class level 6
+- [Lesser Restoration](2.%20Mechanics/spells/lesser-restoration-xphb.md "XPHB") at class level 6
+- [Levitate](2.%20Mechanics/spells/levitate-xphb.md "XPHB") at class level 6
+- [Locate Animals or Plants](2.%20Mechanics/spells/locate-animals-or-plants-xphb.md "XPHB") at class level 6
+- [Locate Object](2.%20Mechanics/spells/locate-object-xphb.md "XPHB") at class level 6
+- [Magic Mouth](2.%20Mechanics/spells/magic-mouth-xphb.md "XPHB") at class level 6
+- [Magic Weapon](2.%20Mechanics/spells/magic-weapon-xphb.md "XPHB") at class level 6
+- [Melf's Acid Arrow](2.%20Mechanics/spells/melfs-acid-arrow-xphb.md "XPHB") at class level 6
+- [Mind Spike](2.%20Mechanics/spells/mind-spike-xphb.md "XPHB") at class level 6
+- [Mirror Image](2.%20Mechanics/spells/mirror-image-xphb.md "XPHB") at class level 6
+- [Misty Step](2.%20Mechanics/spells/misty-step-xphb.md "XPHB") at class level 6
+- [Moonbeam](2.%20Mechanics/spells/moonbeam-xphb.md "XPHB") at class level 6
+- [Nystul's Magic Aura](2.%20Mechanics/spells/nystuls-magic-aura-xphb.md "XPHB") at class level 6
+- [Pass without Trace](2.%20Mechanics/spells/pass-without-trace-xphb.md "XPHB") at class level 6
+- [Phantasmal Force](2.%20Mechanics/spells/phantasmal-force-xphb.md "XPHB") at class level 6
+- [Prayer of Healing](2.%20Mechanics/spells/prayer-of-healing-xphb.md "XPHB") at class level 6
+- [Protection from Poison](2.%20Mechanics/spells/protection-from-poison-xphb.md "XPHB") at class level 6
+- [Ray of Enfeeblement](2.%20Mechanics/spells/ray-of-enfeeblement-xphb.md "XPHB") at class level 6
+- [Rope Trick](2.%20Mechanics/spells/rope-trick-xphb.md "XPHB") at class level 6
+- [Scorching Ray](2.%20Mechanics/spells/scorching-ray-xphb.md "XPHB") at class level 6
+- [See Invisibility](2.%20Mechanics/spells/see-invisibility-xphb.md "XPHB") at class level 6
+- [Shatter](2.%20Mechanics/spells/shatter-xphb.md "XPHB") at class level 6
+- [Silence](2.%20Mechanics/spells/silence-xphb.md "XPHB") at class level 6
+- [Spider Climb](2.%20Mechanics/spells/spider-climb-xphb.md "XPHB") at class level 6
+- [Spike Growth](2.%20Mechanics/spells/spike-growth-xphb.md "XPHB") at class level 6
+- [Spiritual Weapon](2.%20Mechanics/spells/spiritual-weapon-xphb.md "XPHB") at class level 6
+- [Suggestion](2.%20Mechanics/spells/suggestion-xphb.md "XPHB") at class level 6
+- [Warding Bond](2.%20Mechanics/spells/warding-bond-xphb.md "XPHB") at class level 6
+- [Web](2.%20Mechanics/spells/web-xphb.md "XPHB") at class level 6
+- [Zone of Truth](2.%20Mechanics/spells/zone-of-truth-xphb.md "XPHB") at class level 6
+
+## 3rd Level
+
+- [Animate Dead](2.%20Mechanics/spells/animate-dead-xphb.md "XPHB") at class level 6
+- [Beacon of Hope](2.%20Mechanics/spells/beacon-of-hope-xphb.md "XPHB") at class level 6
+- [Bestow Curse](2.%20Mechanics/spells/bestow-curse-xphb.md "XPHB") at class level 6
+- [Blink](2.%20Mechanics/spells/blink-xphb.md "XPHB") at class level 6
+- [Call Lightning](2.%20Mechanics/spells/call-lightning-xphb.md "XPHB") at class level 6
+- [Clairvoyance](2.%20Mechanics/spells/clairvoyance-xphb.md "XPHB") at class level 6
+- [Conjure Animals](2.%20Mechanics/spells/conjure-animals-xphb.md "XPHB") at class level 6
+- [Counterspell](2.%20Mechanics/spells/counterspell-xphb.md "XPHB") at class level 6
+- [Create Food and Water](2.%20Mechanics/spells/create-food-and-water-xphb.md "XPHB") at class level 6
+- [Daylight](2.%20Mechanics/spells/daylight-xphb.md "XPHB") at class level 6
+- [Dispel Magic](2.%20Mechanics/spells/dispel-magic-xphb.md "XPHB") at class level 6
+- [Fear](2.%20Mechanics/spells/fear-xphb.md "XPHB") at class level 6
+- [Fireball](2.%20Mechanics/spells/fireball-xphb.md "XPHB") at class level 6
+- [Fly](2.%20Mechanics/spells/fly-xphb.md "XPHB") at class level 6
+- [Gaseous Form](2.%20Mechanics/spells/gaseous-form-xphb.md "XPHB") at class level 6
+- [Glyph of Warding](2.%20Mechanics/spells/glyph-of-warding-xphb.md "XPHB") at class level 6
+- [Haste](2.%20Mechanics/spells/haste-xphb.md "XPHB") at class level 6
+- [Hypnotic Pattern](2.%20Mechanics/spells/hypnotic-pattern-xphb.md "XPHB") at class level 6
+- [Leomund's Tiny Hut](2.%20Mechanics/spells/leomunds-tiny-hut-xphb.md "XPHB") at class level 6
+- [Lightning Bolt](2.%20Mechanics/spells/lightning-bolt-xphb.md "XPHB") at class level 6
+- [Magic Circle](2.%20Mechanics/spells/magic-circle-xphb.md "XPHB") at class level 6
+- [Major Image](2.%20Mechanics/spells/major-image-xphb.md "XPHB") at class level 6
+- [Mass Healing Word](2.%20Mechanics/spells/mass-healing-word-xphb.md "XPHB") at class level 6
+- [Meld into Stone](2.%20Mechanics/spells/meld-into-stone-xphb.md "XPHB") at class level 6
+- [Nondetection](2.%20Mechanics/spells/nondetection-xphb.md "XPHB") at class level 6
+- [Phantom Steed](2.%20Mechanics/spells/phantom-steed-xphb.md "XPHB") at class level 6
+- [Plant Growth](2.%20Mechanics/spells/plant-growth-xphb.md "XPHB") at class level 6
+- [Protection from Energy](2.%20Mechanics/spells/protection-from-energy-xphb.md "XPHB") at class level 6
+- [Remove Curse](2.%20Mechanics/spells/remove-curse-xphb.md "XPHB") at class level 6
+- [Revivify](2.%20Mechanics/spells/revivify-xphb.md "XPHB") at class level 6
+- [Sending](2.%20Mechanics/spells/sending-xphb.md "XPHB") at class level 6
+- [Sleet Storm](2.%20Mechanics/spells/sleet-storm-xphb.md "XPHB") at class level 6
+- [Slow](2.%20Mechanics/spells/slow-xphb.md "XPHB") at class level 6
+- [Speak with Dead](2.%20Mechanics/spells/speak-with-dead-xphb.md "XPHB") at class level 6
+- [Speak with Plants](2.%20Mechanics/spells/speak-with-plants-xphb.md "XPHB") at class level 6
+- [Spirit Guardians](2.%20Mechanics/spells/spirit-guardians-xphb.md "XPHB") at class level 6
+- [Stinking Cloud](2.%20Mechanics/spells/stinking-cloud-xphb.md "XPHB") at class level 6
+- [Tongues](2.%20Mechanics/spells/tongues-xphb.md "XPHB") at class level 6
+- [Vampiric Touch](2.%20Mechanics/spells/vampiric-touch-xphb.md "XPHB") at class level 6
+- [Water Breathing](2.%20Mechanics/spells/water-breathing-xphb.md "XPHB") at class level 6
+- [Water Walk](2.%20Mechanics/spells/water-walk-xphb.md "XPHB") at class level 6
+- [Wind Wall](2.%20Mechanics/spells/wind-wall-xphb.md "XPHB") at class level 6

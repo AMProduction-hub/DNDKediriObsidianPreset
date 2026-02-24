@@ -1,0 +1,31 @@
+{
+  "size": {
+    "w": 4612,
+    "h": 3261
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [],
+  "bases": [
+    "z_Assets/Worlds/Feywild Of Jayabaya/maps.jpg"
+  ],
+  "overlays": [],
+  "activeBase": "z_Assets/Worlds/Feywild Of Jayabaya/maps.jpg",
+  "measurement": {
+    "scales": {},
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false
+  },
+  "pinSizeOverrides": {},
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "textLayers": []
+}

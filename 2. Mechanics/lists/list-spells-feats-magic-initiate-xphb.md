@@ -1,0 +1,88 @@
+---
+obsidianUIMode: preview
+cssclasses:
+- json5e-note
+tags:
+- ttrpg-cli/spell/list/feat/magic-initiate
+aliases:
+- "Spells for Magic Initiate"
+---
+# Spells for Magic Initiate
+
+## Cantrip
+
+- [Acid Splash](2.%20Mechanics/spells/acid-splash-xphb.md "XPHB") 
+- [Chill Touch](2.%20Mechanics/spells/chill-touch-xphb.md "XPHB") 
+- [Dancing Lights](2.%20Mechanics/spells/dancing-lights-xphb.md "XPHB") 
+- [Druidcraft](2.%20Mechanics/spells/druidcraft-xphb.md "XPHB") 
+- [Elementalism](2.%20Mechanics/spells/elementalism-xphb.md "XPHB") 
+- [Fire Bolt](2.%20Mechanics/spells/fire-bolt-xphb.md "XPHB") 
+- [Guidance](2.%20Mechanics/spells/guidance-xphb.md "XPHB") 
+- [Light](2.%20Mechanics/spells/light-xphb.md "XPHB") 
+- [Mage Hand](2.%20Mechanics/spells/mage-hand-xphb.md "XPHB") 
+- [Mending](2.%20Mechanics/spells/mending-xphb.md "XPHB") 
+- [Message](2.%20Mechanics/spells/message-xphb.md "XPHB") 
+- [Minor Illusion](2.%20Mechanics/spells/minor-illusion-xphb.md "XPHB") 
+- [Poison Spray](2.%20Mechanics/spells/poison-spray-xphb.md "XPHB") 
+- [Prestidigitation](2.%20Mechanics/spells/prestidigitation-xphb.md "XPHB") 
+- [Produce Flame](2.%20Mechanics/spells/produce-flame-xphb.md "XPHB") 
+- [Ray of Frost](2.%20Mechanics/spells/ray-of-frost-xphb.md "XPHB") 
+- [Resistance](2.%20Mechanics/spells/resistance-xphb.md "XPHB") 
+- [Sacred Flame](2.%20Mechanics/spells/sacred-flame-xphb.md "XPHB") 
+- [Shillelagh](2.%20Mechanics/spells/shillelagh-xphb.md "XPHB") 
+- [Shocking Grasp](2.%20Mechanics/spells/shocking-grasp-xphb.md "XPHB") 
+- [Spare the Dying](2.%20Mechanics/spells/spare-the-dying-xphb.md "XPHB") 
+- [Starry Wisp](2.%20Mechanics/spells/starry-wisp-xphb.md "XPHB") 
+- [Thaumaturgy](2.%20Mechanics/spells/thaumaturgy-xphb.md "XPHB") 
+- [True Strike](2.%20Mechanics/spells/true-strike-xphb.md "XPHB") 
+
+## 1st Level
+
+- [Alarm](2.%20Mechanics/spells/alarm-xphb.md "XPHB") 
+- [Animal Friendship](2.%20Mechanics/spells/animal-friendship-xphb.md "XPHB") 
+- [Bane](2.%20Mechanics/spells/bane-xphb.md "XPHB") 
+- [Bless](2.%20Mechanics/spells/bless-xphb.md "XPHB") 
+- [Burning Hands](2.%20Mechanics/spells/burning-hands-xphb.md "XPHB") 
+- [Charm Person](2.%20Mechanics/spells/charm-person-xphb.md "XPHB") 
+- [Chromatic Orb](2.%20Mechanics/spells/chromatic-orb-xphb.md "XPHB") 
+- [Color Spray](2.%20Mechanics/spells/color-spray-xphb.md "XPHB") 
+- [Command](2.%20Mechanics/spells/command-xphb.md "XPHB") 
+- [Comprehend Languages](2.%20Mechanics/spells/comprehend-languages-xphb.md "XPHB") 
+- [Create or Destroy Water](2.%20Mechanics/spells/create-or-destroy-water-xphb.md "XPHB") 
+- [Cure Wounds](2.%20Mechanics/spells/cure-wounds-xphb.md "XPHB") 
+- [Detect Evil and Good](2.%20Mechanics/spells/detect-evil-and-good-xphb.md "XPHB") 
+- [Detect Magic](2.%20Mechanics/spells/detect-magic-xphb.md "XPHB") 
+- [Detect Poison and Disease](2.%20Mechanics/spells/detect-poison-and-disease-xphb.md "XPHB") 
+- [Disguise Self](2.%20Mechanics/spells/disguise-self-xphb.md "XPHB") 
+- [Entangle](2.%20Mechanics/spells/entangle-xphb.md "XPHB") 
+- [Expeditious Retreat](2.%20Mechanics/spells/expeditious-retreat-xphb.md "XPHB") 
+- [Faerie Fire](2.%20Mechanics/spells/faerie-fire-xphb.md "XPHB") 
+- [False Life](2.%20Mechanics/spells/false-life-xphb.md "XPHB") 
+- [Feather Fall](2.%20Mechanics/spells/feather-fall-xphb.md "XPHB") 
+- [Find Familiar](2.%20Mechanics/spells/find-familiar-xphb.md "XPHB") 
+- [Fog Cloud](2.%20Mechanics/spells/fog-cloud-xphb.md "XPHB") 
+- [Goodberry](2.%20Mechanics/spells/goodberry-xphb.md "XPHB") 
+- [Grease](2.%20Mechanics/spells/grease-xphb.md "XPHB") 
+- [Guiding Bolt](2.%20Mechanics/spells/guiding-bolt-xphb.md "XPHB") 
+- [Healing Word](2.%20Mechanics/spells/healing-word-xphb.md "XPHB") 
+- [Ice Knife](2.%20Mechanics/spells/ice-knife-xphb.md "XPHB") 
+- [Identify](2.%20Mechanics/spells/identify-xphb.md "XPHB") 
+- [Illusory Script](2.%20Mechanics/spells/illusory-script-xphb.md "XPHB") 
+- [Inflict Wounds](2.%20Mechanics/spells/inflict-wounds-xphb.md "XPHB") 
+- [Jump](2.%20Mechanics/spells/jump-xphb.md "XPHB") 
+- [Longstrider](2.%20Mechanics/spells/longstrider-xphb.md "XPHB") 
+- [Mage Armor](2.%20Mechanics/spells/mage-armor-xphb.md "XPHB") 
+- [Magic Missile](2.%20Mechanics/spells/magic-missile-xphb.md "XPHB") 
+- [Protection from Evil and Good](2.%20Mechanics/spells/protection-from-evil-and-good-xphb.md "XPHB") 
+- [Purify Food and Drink](2.%20Mechanics/spells/purify-food-and-drink-xphb.md "XPHB") 
+- [Ray of Sickness](2.%20Mechanics/spells/ray-of-sickness-xphb.md "XPHB") 
+- [Sanctuary](2.%20Mechanics/spells/sanctuary-xphb.md "XPHB") 
+- [Shield](2.%20Mechanics/spells/shield-xphb.md "XPHB") 
+- [Shield of Faith](2.%20Mechanics/spells/shield-of-faith-xphb.md "XPHB") 
+- [Silent Image](2.%20Mechanics/spells/silent-image-xphb.md "XPHB") 
+- [Sleep](2.%20Mechanics/spells/sleep-xphb.md "XPHB") 
+- [Speak with Animals](2.%20Mechanics/spells/speak-with-animals-xphb.md "XPHB") 
+- [Tasha's Hideous Laughter](2.%20Mechanics/spells/tashas-hideous-laughter-xphb.md "XPHB") 
+- [Tenser's Floating Disk](2.%20Mechanics/spells/tensers-floating-disk-xphb.md "XPHB") 
+- [Thunderwave](2.%20Mechanics/spells/thunderwave-xphb.md "XPHB") 
+- [Unseen Servant](2.%20Mechanics/spells/unseen-servant-xphb.md "XPHB")
